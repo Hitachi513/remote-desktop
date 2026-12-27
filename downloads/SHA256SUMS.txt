@@ -1,0 +1,3 @@
+2154e1a63dbe9155782c2eedce50b2f32465c0218b6a06cd4a0dad1c81430019  RemoteDesk-0.7.0-macOS-arm64.pkg
+ac80914a83a10c1c4cec2da8a78a30dcfb010b6a2eddf32ea2cf44ebc272d415  RemoteDesk-0.7.0-macOS-x64.pkg
+aad27d55e1e31e0f75abf97d7970bd68a44f47a778acc990571121fd8415d472  RemoteDesk-Setup-0.7.0.exe

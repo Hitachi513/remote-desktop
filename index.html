@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>遠端桌面 — 用手機瀏覽器操作你的 Mac 與 Windows</title>
-  <meta name="description" content="不用安裝手機 App。打開瀏覽器就能看到並操作你的 Mac 或 Windows 電腦：觸控板手勢、快捷鍵面板、中文輸入、電腦整頁直接控制，支援同 Wi-Fi 與 Tailscale 外出連線。免費下載 macOS／Windows 版。">
+  <meta name="description" content="不用安裝手機 App。打開瀏覽器就能看到並操作你的 Mac 或 Windows 電腦：觸控板手勢、快捷鍵面板、中文輸入、電腦整頁直接控制，支援同 Wi-Fi 與 Tailscale 外出連線。macOS 與 Windows 一鍵安裝檔，安裝後自動部署、背景啟動，內建主機狀態面板。免費下載。">
   <meta name="theme-color" content="#05060a">
   <meta property="og:title" content="遠端桌面 — 用手機瀏覽器操作你的 Mac 與 Windows">
-  <meta property="og:description" content="手機免安裝 App。打開瀏覽器就能直接操作 Mac 與 Windows：手勢、快捷鍵、鍵盤與滾輪，還能用 Tailscale 從外網加密連線。">
+  <meta property="og:description" content="手機免安裝 App。打開瀏覽器就能直接操作 Mac 與 Windows：手勢、快捷鍵、鍵盤與滾輪。v0.7.0 提供 macOS／Windows 完整安裝檔，自動部署並內建主機狀態面板。">
   <meta property="og:type" content="website">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="style.css">
@@ -30,11 +30,12 @@
       <nav class="nav" aria-label="主要導覽">
         <a href="#features">功能特色</a>
         <a href="#how">操作方式</a>
+        <a href="#panel">主機面板</a>
         <a href="#guide">使用教學</a>
         <a href="#security">安全機制</a>
         <a href="#faq">常見問題</a>
       </nav>
-      <a class="btn btn-primary btn-small header-cta" href="downloads/remote-desktop-v0.6.0.zip" download="remote-desktop-v0.6.0.zip">
+      <a class="btn btn-primary btn-small header-cta" href="#download">
         <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 20h16"/></svg>
         免費下載
       </a>
@@ -47,25 +48,26 @@
       <div class="hero-glow" aria-hidden="true"></div>
       <div class="container hero-grid">
         <div class="hero-copy">
-          <p class="hero-eyebrow"><span class="pulse-dot" aria-hidden="true"></span> v0.6.0・macOS＋Windows 被控端</p>
+          <p class="hero-eyebrow"><span class="pulse-dot" aria-hidden="true"></span> v0.7.0・macOS＋Windows 一鍵安裝檔</p>
           <h1>手機打開瀏覽器，<br><span class="grad">直接操作你的電腦。</span></h1>
-          <p class="lead">不用安裝手機 App。打開網頁就能看到 Mac 或 Windows 的即時畫面——觸控板手勢、鍵盤、快捷鍵與滾輪，全部在掌心裡完成。</p>
+          <p class="lead">不用安裝手機 App。下載完整安裝檔，雙擊安裝就自動部署並在背景啟動被控端；打開瀏覽器就能看到 Mac 或 Windows 的即時畫面——觸控板手勢、鍵盤、快捷鍵與滾輪，全部在掌心裡完成。</p>
           <div class="hero-actions">
-            <a class="btn btn-primary btn-lg" href="downloads/remote-desktop-v0.6.0.zip" download="remote-desktop-v0.6.0.zip">
+            <a class="btn btn-primary btn-lg" href="#download">
               <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 20h16"/></svg>
-              免費下載 v0.6.0
+              免費下載 v0.7.0
             </a>
             <a class="btn btn-ghost btn-lg" href="#guide">
               看使用教學
               <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m0 0-5.5-5.5M19 12l-5.5 5.5"/></svg>
             </a>
           </div>
-          <p class="hero-meta">macOS 與 Windows 通用 ZIP・108 KB・含完整原始碼・零 npm 依賴</p>
+          <p class="hero-meta">macOS 安裝檔（.pkg：Apple 晶片／Intel）・Windows 安裝程式（Setup.exe）・內建 Node.js runtime・約 36–42 MB</p>
           <ul class="hero-chips" aria-label="重點特色">
-            <li>60 fps 目標</li>
-            <li>手機＋電腦控制器</li>
-            <li>Tailscale 加密外出</li>
-            <li>擁有者密碼保護</li>
+            <li>60 fps</li>
+            <li>手機觸控板</li>
+            <li>Tailscale 外出</li>
+            <li>擁有者密碼</li>
+            <li>主機狀態面板</li>
           </ul>
         </div>
 
@@ -96,8 +98,8 @@
       <div class="container hero-strip" aria-label="重點數據">
         <div><strong>2</strong><span>被控端平台<br>macOS・Windows</span></div>
         <div><strong>60</strong><span>目標影格率（fps）<br>有變化才送新影格</span></div>
-        <div><strong>0</strong><span>npm 依賴<br>不需要 npm install</span></div>
-        <div><strong>1</strong><span>瀏覽器就搞定<br>手機／電腦都能控制</span></div>
+        <div><strong>1</strong><span>鍵安裝<br>自動部署、背景啟動</span></div>
+        <div><strong>0</strong><span>手機 App<br>瀏覽器就搞定</span></div>
       </div>
     </section>
 
@@ -225,13 +227,56 @@
       </div>
     </section>
 
+    <!-- ===================== HOST PANEL ===================== -->
+    <section class="section panel-section" id="panel">
+      <div class="container">
+        <header class="section-head center reveal">
+          <p class="eyebrow">HOST PANEL・主機狀態面板</p>
+          <h2>被控端跑得順不順，<br>打開面板一眼就知道。</h2>
+          <p class="section-lead">安裝完成後被控端就在背景待命，桌面與開始功能表都有「遠端桌面 面板」捷徑。面板<b>只限這台電腦本機開啟</b>（區網、手機與 Tailscale 都連不進來），內容唯讀，不會顯示或傳送密碼。</p>
+        </header>
+
+        <ul class="panel-points">
+          <li class="reveal">
+            <strong>影格率走勢</strong>
+            <span>目前 fps、3 秒平均與最近兩分鐘折線圖，以及擷取模式、輸出尺寸、helper 狀態與影格計數。</span>
+          </li>
+          <li class="reveal">
+            <strong>系統資源</strong>
+            <span>CPU、記憶體、磁碟、電池與開機時間，數字直接讀自這台電腦，不必另外安裝監控工具。</span>
+          </li>
+          <li class="reveal">
+            <strong>連線與配對</strong>
+            <span>已連線的控制器、訪客配對碼（點一下複製）、擁有者設定與 Tailscale 狀態一目了然。</span>
+          </li>
+          <li class="reveal">
+            <strong>網址一鍵複製</strong>
+            <span>固定 HTTPS（Tailscale Serve）、區網、Tailscale 直連與面板網址全部整理好，點一下就能複製。</span>
+          </li>
+        </ul>
+
+        <figure class="panel-frame reveal">
+          <div class="window-bar" aria-hidden="true">
+            <span class="dots"><i></i><i></i><i></i></span>
+            <span class="url">
+              <svg viewBox="0 0 24 24" width="10" height="10" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
+              <span>127.0.0.1:8080/panel/</span>
+            </span>
+            <span class="win-tag">只限本機</span>
+          </div>
+          <img src="assets/panel-status.png" width="1440" height="2123" alt="主機狀態面板示意畫面：上方顯示目前影格率、CPU、記憶體與已連線控制器；中間是影格率走勢圖、安全性與配對、系統資源、控制器連線與系統服務；下方是可一鍵複製的固定 HTTPS、區網與 Tailscale 網址。" loading="lazy" decoding="async">
+        </figure>
+        <p class="panel-caption reveal">示意畫面，使用虛構的主機名稱、IP 與帳號。macOS 用 <code>remotedesk panel</code> 或「遠端桌面 面板」App 開啟；Windows 雙擊桌面「遠端桌面 面板」捷徑。</p>
+      </div>
+    </section>
+
     <!-- ===================== GUIDE ===================== -->
     <section class="section" id="guide">
       <div class="container">
         <header class="section-head reveal">
           <p class="eyebrow">GETTING STARTED・使用教學</p>
           <h2>從下載到連線，四個步驟。</h2>
-          <p class="section-lead">被控端需要 Node.js 18 以上；在要「被控制」的電腦上啟動一次，之後手機或電腦打開終端機印出的網址就能使用。下載的壓縮檔已同時包含 macOS 與 Windows 版本。</p>
+          <p class="section-lead">下載完整安裝檔（macOS 是 <code>.pkg</code>、Windows 是 <code>Setup.exe</code>），雙擊安裝就會自動部署被控端、內建 Node.js runtime、設定登入後自動啟動，並在背景開始待命。不需要另外安裝 Node.js，也不用解壓縮。</p>
         </header>
 
         <div class="guide-tabs" role="tablist" aria-label="選擇被控端作業系統">
@@ -250,36 +295,38 @@
           <div class="steps">
             <article class="step reveal">
               <span class="step-num">STEP 01</span>
-              <h3>準備環境</h3>
-              <p>需要 macOS 13 以上、Node.js 18 以上，以及 Xcode Command Line Tools（提供編譯 helper 的 <code>swiftc</code>）。要到外網使用時，Mac 與手機都安裝 Tailscale 並登入同一個帳號。</p>
-              <pre class="code-block"><code>xcode-select --install</code><button class="copy-btn" type="button" data-copy-text="xcode-select --install">複製</button></pre>
+              <h3>下載並執行安裝檔</h3>
+              <p>需要 macOS 13 以上。Apple 晶片（M 系列）選 <strong>arm64</strong> 安裝檔，Intel Mac 選 <strong>x64</strong>；雙擊 <code>.pkg</code> 後照著「繼續 → 安裝」完成。安裝程式會把被控端放到 <code>/usr/local/RemoteDesk</code>、面板 App 放進「應用程式」，加入登入時自動啟動的 LaunchAgent，並立刻在背景啟動被控端。</p>
+              <p>這個安裝檔沒有 Apple Developer ID 簽章，第一次開啟若被 Gatekeeper 擋下，請在安裝檔上按右鍵 →「打開」→ 再按「打開」；或到「系統設定 → 隱私與安全性」按「仍要打開」。</p>
             </article>
 
             <article class="step reveal">
               <span class="step-num">STEP 02</span>
-              <h3>解壓縮並啟動被控端</h3>
-              <p>把下載的 ZIP 解壓縮，在終端機進入資料夾後執行啟動腳本。第一次啟動會自動編譯 Swift helper（<code>host/bin/RDHost</code>），不需要 <code>npm install</code>。</p>
-              <pre class="code-block"><code>cd remote-desktop
-./host/start.sh</code><button class="copy-btn" type="button" data-copy-text="cd remote-desktop
-./host/start.sh">複製</button></pre>
+              <h3>開權限，重新啟動被控端</h3>
+              <p>到「系統設定 → 隱私與安全性 → 螢幕與系統錄音」與「輔助使用」，按「+」把 <code>/usr/local/RemoteDesk/host/bin/RDHost</code> 加入並開啟（更新安裝檔後若權限失效，先移除再重新加入），然後在終端機執行：</p>
+              <pre class="code-block"><code>remotedesk restart</code><button class="copy-btn" type="button" data-copy-text="remotedesk restart">複製</button></pre>
             </article>
 
             <article class="step reveal">
               <span class="step-num">STEP 03</span>
-              <h3>開權限，設定擁有者密碼</h3>
-              <p>到「系統設定 → 隱私與安全性」允許終端機的「螢幕與系統錄音」與「輔助使用」，授權後重新啟動 <code>./host/start.sh</code>。打開終端機顯示的網址 → 點這台電腦 → 輸入終端機的 6 位首次設定碼 → 自訂擁有者密碼（6–128 字元）。</p>
+              <h3>設定擁有者密碼</h3>
+              <p>安裝完成會自動打開本機「主機狀態面板」（之後用桌面捷徑、「應用程式」或 <code>remotedesk panel</code> 開啟）。記下面板上的 6 位首次設定碼；手機或另一台電腦打開網址 → 點這台電腦 →「設為我的裝置」→ 輸入首次設定碼並自訂擁有者密碼（6–128 字元）。</p>
             </article>
 
             <article class="step reveal">
               <span class="step-num">STEP 04</span>
               <h3>開始控制，外出用 Tailscale</h3>
-              <p>之後打開同一個網址，點一下這台電腦、輸入密碼就能連線。同 Wi-Fi 用終端機印出的區網網址；外出時讓手機連上 Tailscale，用固定 HTTPS 網址（先執行一次下面的指令開通）或 Tailscale 直連網址。</p>
-              <pre class="code-block"><code>./host/serve.sh</code><button class="copy-btn" type="button" data-copy-text="./host/serve.sh">複製</button></pre>
+              <p>之後打開同一個網址，點一下這台電腦、輸入密碼就能連線。同 Wi-Fi 用面板或終端機顯示的區網網址；外出時讓手機連上 Tailscale，用固定 HTTPS 網址（先執行一次下面的指令開通 Tailscale Serve）或 Tailscale 直連網址。</p>
+              <pre class="code-block"><code>remotedesk serve</code><button class="copy-btn" type="button" data-copy-text="remotedesk serve">複製</button></pre>
             </article>
           </div>
           <div class="guide-note reveal">
             <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.5h.01"/></svg>
-            <span><strong>想先不碰真實螢幕與輸入？</strong>執行 <code>./host/start.sh --test-pattern --no-input --device-file /tmp/rd-test.json</code> 會用測試畫面與模擬輸入啟動，可以先熟悉手勢與介面，不會動到真正的 <code>host/device.json</code>。</span>
+            <span><strong>常用指令：</strong><code>remotedesk status</code> 看狀態、<code>remotedesk logs</code> 看日誌、<code>remotedesk panel</code> 開面板、<code>remotedesk restart</code> 重新啟動、<code>remotedesk serve</code> 開通固定 HTTPS。解除安裝請執行 <code>sudo remotedesk uninstall</code>，會一併移除程式、面板 App、LaunchAgent 與使用者設定。</span>
+          </div>
+          <div class="guide-note reveal">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.5h.01"/></svg>
+            <span><strong>想先不碰真實螢幕與輸入？</strong>執行 <code>/usr/local/RemoteDesk/bin/launch-host.sh --port 8099 --test-pattern --no-input --device-file /tmp/rd-test.json</code> 會用測試畫面與模擬輸入在另一個連接埠啟動，不會動到真正的擁有者設定。</span>
           </div>
         </div>
 
@@ -288,40 +335,38 @@
           <div class="steps">
             <article class="step reveal">
               <span class="step-num">STEP 01</span>
-              <h3>準備環境</h3>
-              <p>需要 Windows 10／11（已登入桌面工作階段）與 Node.js 18 以上。helper 使用系統內建的 .NET Framework 4.x <code>csc.exe</code> 自動編譯，不需要 Visual Studio、.NET SDK 或任何第三方套件。外出使用時，Windows 與手機安裝 Tailscale 並登入同一個帳號。</p>
-              <pre class="code-block"><code>node -v</code><button class="copy-btn" type="button" data-copy-text="node -v">複製</button></pre>
+              <h3>下載並執行安裝程式</h3>
+              <p>需要 Windows 10／11（64 位元，已登入桌面工作階段）。雙擊 <code>RemoteDesk-Setup-0.7.0.exe</code> 照著畫面完成安裝：不需要系統管理員權限，被控端與內建 Node.js runtime 會安裝到 <code>%LOCALAPPDATA%\RemoteDesk</code>，並自動設定登入 Windows 時在背景啟動，同時在桌面與開始功能表建立「遠端桌面 面板」捷徑。</p>
+              <p>安裝程式沒有付費的程式碼簽章，SmartScreen 可能顯示「Windows 已保護您的電腦」：按「更多資訊」→「仍要執行」。第一次啟動時防火牆若詢問是否允許 <code>node.exe</code>，請勾選「私人網路」並按「允許存取」。</p>
             </article>
 
             <article class="step reveal">
               <span class="step-num">STEP 02</span>
-              <h3>解壓縮並啟動被控端</h3>
-              <p>把 ZIP 解壓縮到例如 <code>C:\remote-desktop</code>，在命令提示字元（cmd）進入資料夾後執行 <code>host\start.cmd</code>。它會先編譯 <code>host\bin\RDHost.exe</code>，再啟動伺服器；第一次啟動防火牆跳出提示時，請允許「私人網路」。</p>
-              <pre class="code-block"><code>cd /d C:\remote-desktop
-host\start.cmd</code><button class="copy-btn" type="button" data-copy-text="cd /d C:\remote-desktop
-host\start.cmd">複製</button></pre>
+              <h3>開啟主機狀態面板</h3>
+              <p>安裝完成後會自動打開本機的主機狀態面板；之後雙擊桌面「遠端桌面 面板」捷徑即可。被控端已在背景待命，不用手動啟動，面板也只限這台電腦開啟。</p>
+              <pre class="code-block"><code>http://127.0.0.1:8080/panel/</code><button class="copy-btn" type="button" data-copy-text="http://127.0.0.1:8080/panel/">複製</button></pre>
             </article>
 
             <article class="step reveal">
               <span class="step-num">STEP 03</span>
               <h3>設定 Windows 自己的擁有者密碼</h3>
-              <p>打開 Windows 終端機印出的網址 → 點這台電腦 → 輸入 Windows 顯示的 6 位首次設定碼 → 自訂擁有者密碼。密碼與 <code>host\device.json</code> 是每台電腦各自獨立的，不要從別台電腦複製 <code>device.json</code> 過來。</p>
+              <p>記下面板上的 6 位首次設定碼（點一下即可複製）。手機或另一台電腦打開面板或終端機顯示的網址（固定 HTTPS／區網／Tailscale）→ 點這台電腦 →「設為我的裝置」→ 輸入首次設定碼並自訂擁有者密碼。密碼與 <code>host\device.json</code> 是每台電腦各自獨立的，不要從別台電腦複製 <code>device.json</code> 過來。</p>
             </article>
 
             <article class="step reveal">
               <span class="step-num">STEP 04</span>
               <h3>開始控制，開通固定 HTTPS 網址</h3>
-              <p>同 Wi-Fi 用終端機的區網網址；外出讓手機連上 Tailscale。想用固定的 HTTPS 網址，在 Windows 執行一次 <code>host\serve.cmd</code>，之後開終端機顯示的 <code>https://&lt;你的-MagicDNS&gt;/rd/</code>；<code>host\serve.cmd status</code> 可查看設定。</p>
-              <pre class="code-block"><code>host\serve.cmd</code><button class="copy-btn" type="button" data-copy-text="host\serve.cmd">複製</button></pre>
+              <p>同 Wi-Fi 用面板上的區網網址；外出讓手機連上 Tailscale。想用固定的 HTTPS 網址，在 Windows 執行一次下面的指令（只需一次），之後開 <code>https://&lt;你的-MagicDNS&gt;/rd/</code>；把 <code>on</code> 改成 <code>status</code> 可查看設定、改成 <code>off</code> 可關閉。</p>
+              <pre class="code-block"><code>"%LOCALAPPDATA%\RemoteDesk\host\serve.cmd"</code><button class="copy-btn" type="button" data-copy-text="&quot;%LOCALAPPDATA%\RemoteDesk\host\serve.cmd&quot;">複製</button></pre>
             </article>
           </div>
           <div class="guide-note reveal">
             <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.5h.01"/></svg>
-            <span><strong>Windows 小提醒：</strong>先在 cmd 執行 <code>host\start.cmd --test-pattern --no-input --device-file host\test-device.json</code> 可以安全試玩。被控端必須在已登入的桌面啟動；UAC 提示、鎖定／登入畫面與 <code>Ctrl+Alt+Del</code> 無法由遠端控制，目標視窗是管理員權限時被控端也要以管理員身分啟動。</span>
+            <span><strong>Windows 小提醒：</strong>被控端必須在已登入的桌面啟動；UAC 提示、鎖定／登入畫面與 <code>Ctrl+Alt+Del</code> 無法由遠端控制，目標視窗是管理員權限時被控端也要以管理員身分啟動。安全試玩可用 <code>"%LOCALAPPDATA%\RemoteDesk\runtime\node.exe" "%LOCALAPPDATA%\RemoteDesk\host\server.js" --port 8099 --test-pattern --no-input --device-file "%TEMP%\rd-test.json"</code>。解除安裝可從「設定 → 應用程式 → 已安裝的應用程式」選「遠端桌面 被控端」，或執行 <code>%LOCALAPPDATA%\RemoteDesk\uninstall.exe</code>。</span>
           </div>
         </div>
 
-        <p class="guide-foot reveal">下載的 ZIP 內含 <code>README.md</code> 完整圖文說明，涵蓋終端機指令、連接埠與 Serve 設定、網路方式與疑難排解。</p>
+        <p class="guide-foot reveal">下載資料夾另附 <a href="downloads/SHA256SUMS.txt">SHA256SUMS.txt</a> 校驗檔；更完整的指令、連接埠、Serve 設定與疑難排解請見 <a href="https://github.com/Hitachi513/remote-desktop#readme" target="_blank" rel="noopener">GitHub 專案說明</a>。</p>
       </div>
     </section>
 
@@ -354,7 +399,7 @@ host\start.cmd">複製</button></pre>
                 <span class="security-ico" aria-hidden="true">
                   <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v5.5c0 4.2 2.8 7.6 7 9.5 4.2-1.9 7-5.3 7-9.5V6z"/><path d="m9.2 12 2 2 3.6-3.8"/></svg>
                 </span>
-                <div><h3>密碼只存在你的電腦</h3><p>擁有者密碼以 scrypt＋隨機 salt 雜湊存在被控端的 <code>host/device.json</code>（macOS 權限 0600），不會回傳或儲存在手機；控制器只在記憶體保留，不寫入 localStorage／sessionStorage。</p></div>
+                <div><h3>密碼只存在你的電腦</h3><p>擁有者密碼以 scrypt＋隨機 salt 雜湊存在被控端的 <code>device.json</code>（macOS：<code>~/Library/Application Support/RemoteDesk/</code>、Windows：<code>%LOCALAPPDATA%\RemoteDesk\host\</code>，權限 0600），不會回傳或儲存在手機，主機狀態面板也看不到；控制器只在記憶體保留，不寫入 localStorage／sessionStorage。</p></div>
               </li>
               <li class="security-item reveal">
                 <span class="security-ico" aria-hidden="true">
@@ -387,7 +432,7 @@ host\start.cmd">複製</button></pre>
           <div class="download-head">
             <p class="eyebrow">DOWNLOAD・免費下載</p>
             <h2>準備好把電腦放進口袋了嗎？</h2>
-            <p class="lead">同一份跨平台壓縮檔，包含 macOS 與 Windows 被控端、手機與電腦控制器網頁，以及完整圖文說明。下載後即可離線保存，不需要註冊。</p>
+            <p class="lead">依你的電腦選擇完整安裝檔：macOS 是 <code>.pkg</code>、Windows 是 <code>Setup.exe</code>。雙擊安裝就會自動部署、內建 Node.js runtime 與主機狀態面板，並在背景啟動、登入後自動啟動；不需要另外安裝 Node.js，也不用解壓縮。</p>
           </div>
 
           <div class="os-cards">
@@ -398,16 +443,22 @@ host\start.cmd">複製</button></pre>
                 </span>
                 <h3>macOS 版 <span class="os-badge" hidden>偵測到你的系統</span></h3>
               </div>
-              <p class="os-desc">Swift helper 以 ScreenCaptureKit 的 SCStream 連續擷取主螢幕，目標 60 fps；滑鼠與鍵盤以 CGEvent 注入。</p>
+              <p class="os-desc">Swift helper 以 ScreenCaptureKit 的 SCStream 連續擷取主螢幕，目標 60 fps；滑鼠與鍵盤以 CGEvent 注入。安裝後由 LaunchAgent 背景執行，登入時自動啟動。</p>
               <ul class="os-req">
-                <li>macOS 13 以上、Node.js 18 以上</li>
-                <li>Xcode Command Line Tools（第一次啟動自動編譯 helper）</li>
-                <li>解壓縮後執行 <code>./host/start.sh</code></li>
+                <li>macOS 13 以上；Apple 晶片（arm64）與 Intel（x64）各有一份安裝檔</li>
+                <li>安裝到 <code>/usr/local/RemoteDesk</code>，內建 Node.js runtime 與 universal RDHost，並在「應用程式」建立「遠端桌面 面板」App</li>
+                <li>未含 Apple Developer ID 簽章：首次開啟請在 <code>.pkg</code> 上按右鍵 →「打開」，再到「隱私與安全性」允許 RDHost 的螢幕與系統錄音、輔助使用</li>
               </ul>
-              <a class="btn btn-primary btn-lg" href="downloads/remote-desktop-v0.6.0.zip" download="remote-desktop-v0.6.0.zip" data-download>
-                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 20h16"/></svg>
-                下載 macOS 版 <span class="dl-size">ZIP・108 KB</span>
-              </a>
+              <div class="os-actions">
+                <a class="btn btn-primary btn-lg" href="downloads/RemoteDesk-0.7.0-macOS-arm64.pkg" download="RemoteDesk-0.7.0-macOS-arm64.pkg" data-download>
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 20h16"/></svg>
+                  下載 macOS 版 <span class="dl-size">Apple 晶片・PKG・41.0 MB</span>
+                </a>
+                <a class="btn btn-ghost os-alt-btn" href="downloads/RemoteDesk-0.7.0-macOS-x64.pkg" download="RemoteDesk-0.7.0-macOS-x64.pkg" data-download>
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 20h16"/></svg>
+                  Intel Mac 版（x64）<span class="dl-size">PKG・42.4 MB</span>
+                </a>
+              </div>
             </article>
 
             <article class="os-card" data-os="win">
@@ -417,25 +468,30 @@ host\start.cmd">複製</button></pre>
                 </span>
                 <h3>Windows 版 <span class="os-badge" hidden>偵測到你的系統</span></h3>
               </div>
-              <p class="os-desc">C# helper 以 GDI 擷取主螢幕、GDI+ 編碼 JPEG，SendInput 注入滑鼠與鍵盤；使用系統內建 .NET Framework 4.x 編譯，免 SDK。</p>
+              <p class="os-desc">C# helper 以 GDI 擷取主螢幕、GDI+ 編碼 JPEG，SendInput 注入滑鼠與鍵盤；安裝程式把已編譯的 RDHost.exe、Node.js runtime 與被控端放進使用者目錄，免系統管理員權限。</p>
               <ul class="os-req">
-                <li>Windows 10／11（需在已登入的桌面工作階段執行）</li>
-                <li>Node.js 18 以上；helper 由系統內建 <code>csc.exe</code> 自動編譯</li>
-                <li>解壓縮後在 cmd 執行 <code>host\start.cmd</code></li>
+                <li>Windows 10／11（64 位元，需在已登入的桌面工作階段執行）</li>
+                <li>每位使用者安裝到 <code>%LOCALAPPDATA%\RemoteDesk</code>，安裝完立刻背景啟動、登入 Windows 時自動啟動</li>
+                <li>桌面與開始功能表新增「遠端桌面 面板」捷徑；未含付費程式碼簽章，SmartScreen 提示時請按「更多資訊」→「仍要執行」</li>
               </ul>
-              <a class="btn btn-primary btn-lg" href="downloads/remote-desktop-v0.6.0.zip" download="remote-desktop-v0.6.0.zip" data-download>
-                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 20h16"/></svg>
-                下載 Windows 版 <span class="dl-size">ZIP・108 KB</span>
-              </a>
+              <div class="os-actions">
+                <a class="btn btn-primary btn-lg" href="downloads/RemoteDesk-Setup-0.7.0.exe" download="RemoteDesk-Setup-0.7.0.exe" data-download>
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 20h16"/></svg>
+                  下載 Windows 版 <span class="dl-size">Setup.exe・35.9 MB</span>
+                </a>
+              </div>
             </article>
           </div>
 
           <div class="download-meta">
-            <div><span>檔案</span><code>remote-desktop-v0.6.0.zip</code></div>
-            <div><span>大小</span><code>108 KB（109,806 bytes）</code></div>
-            <div class="hash"><span>SHA-256</span><code>b8e9b3f2248a61ad95d1312a5d571cda14d97ddbfb52a62d5a23731fab89d22a</code><button class="copy-btn" type="button" data-copy-text="b8e9b3f2248a61ad95d1312a5d571cda14d97ddbfb52a62d5a23731fab89d22a">複製</button></div>
+            <div><span>macOS arm64</span><code>RemoteDesk-0.7.0-macOS-arm64.pkg・41.0 MB（41,006,743 bytes）</code></div>
+            <div class="hash"><span>SHA-256</span><code>2154e1a63dbe9155782c2eedce50b2f32465c0218b6a06cd4a0dad1c81430019</code><button class="copy-btn" type="button" data-copy-text="2154e1a63dbe9155782c2eedce50b2f32465c0218b6a06cd4a0dad1c81430019">複製</button></div>
+            <div><span>macOS x64</span><code>RemoteDesk-0.7.0-macOS-x64.pkg・42.4 MB（42,444,997 bytes）</code></div>
+            <div class="hash"><span>SHA-256</span><code>ac80914a83a10c1c4cec2da8a78a30dcfb010b6a2eddf32ea2cf44ebc272d415</code><button class="copy-btn" type="button" data-copy-text="ac80914a83a10c1c4cec2da8a78a30dcfb010b6a2eddf32ea2cf44ebc272d415">複製</button></div>
+            <div><span>Windows x64</span><code>RemoteDesk-Setup-0.7.0.exe・35.9 MB（35,886,422 bytes）</code></div>
+            <div class="hash"><span>SHA-256</span><code>aad27d55e1e31e0f75abf97d7970bd68a44f47a778acc990571121fd8415d472</code><button class="copy-btn" type="button" data-copy-text="aad27d55e1e31e0f75abf97d7970bd68a44f47a778acc990571121fd8415d472">複製</button></div>
           </div>
-          <p class="download-note">兩個按鈕下載的是同一份跨平台 ZIP（v0.6.0），內含完整原始碼與 <code>README.md</code>；校驗檔 <a href="downloads/remote-desktop-v0.6.0.zip.sha256">SHA-256</a> 也放在下載資料夾。</p>
+          <p class="download-note">三個檔案都是完整安裝程式（不是壓縮檔），內含被控端程式、Node.js runtime 與主機狀態面板。macOS 依晶片選擇 arm64 或 x64；兩個平台的安裝檔目前都沒有付費程式碼簽章，首次開啟請依上方教學通過 Gatekeeper／SmartScreen 提示。校驗檔 <a href="downloads/SHA256SUMS.txt">SHA256SUMS.txt</a> 也放在下載資料夾，可在終端機用 <code>shasum -a 256 -c SHA256SUMS.txt</code> 核對。</p>
         </div>
       </div>
     </section>
@@ -451,19 +507,19 @@ host\start.cmd">複製</button></pre>
         <div class="faq-list">
           <details class="faq-item reveal">
             <summary>手機需要安裝 App 嗎？</summary>
-            <div class="faq-body"><p>不需要。手機或電腦只要用瀏覽器打開被控端終端機印出的網址就能操作；真正需要安裝在電腦上的只有 Node.js，以及 macOS 的 Xcode Command Line Tools（Windows 的 helper 用系統內建的 .NET Framework 編譯）。</p></div>
+            <div class="faq-body"><p>不需要。手機或電腦只要用瀏覽器打開被控端的網址就能操作。電腦端也只需要下載安裝檔：macOS 是 <code>.pkg</code>、Windows 是 <code>Setup.exe</code>，內建 Node.js runtime 與被控端 helper，不用另外安裝 Node.js，也不用解壓縮。</p></div>
           </details>
           <details class="faq-item reveal">
             <summary>一定要使用 Tailscale 嗎？</summary>
-            <div class="faq-body"><p>不一定。在同一個 Wi-Fi／區網時，直接用終端機印出的區網網址（<code>http://192.168.x.x:8080/</code>）就能連線。外出建議用 Tailscale（點對點加密、可設固定 HTTPS 網址）；也可以在啟動時加 <code>--tunnel</code> 用 Cloudflare Tunnel 產生暫時的 HTTPS 網址，但流量會經過第三方。</p></div>
+            <div class="faq-body"><p>不一定。在同一個 Wi-Fi／區網時，直接用面板或終端機顯示的區網網址（<code>http://192.168.x.x:8080/</code>）就能連線。外出建議用 Tailscale（點對點加密、可設固定 HTTPS 網址，macOS 用 <code>remotedesk serve</code>、Windows 用 <code>host\serve.cmd</code> 開通）；也可以在啟動時加 <code>--tunnel</code> 用 Cloudflare Tunnel 產生暫時的 HTTPS 網址，但流量會經過第三方。</p></div>
           </details>
           <details class="faq-item reveal">
             <summary>Windows 電腦也能被控制嗎？</summary>
-            <div class="faq-body"><p>可以，Windows 10／11 是正式支援的被控端。需在已登入的桌面工作階段啟動，且 UAC 提示、鎖定／登入畫面與 <code>Ctrl+Alt+Del</code> 無法由遠端控制；如果目標視窗是管理員權限，被控端也要用管理員身分啟動。Windows 的快捷鍵面板目前仍顯示 ⌘ 字樣，但功能對應 Ctrl；三指上滑與左右滑則對應 Win+Tab 與 Win+Ctrl+←／→。</p></div>
+            <div class="faq-body"><p>可以，Windows 10／11（64 位元）是正式支援的被控端，安裝檔會裝到目前使用者的 <code>%LOCALAPPDATA%\RemoteDesk</code> 並設定登入自動啟動。需在已登入的桌面工作階段執行，且 UAC 提示、鎖定／登入畫面與 <code>Ctrl+Alt+Del</code> 無法由遠端控制；如果目標視窗是管理員權限，被控端也要用管理員身分啟動。Windows 的快捷鍵面板目前仍顯示 ⌘ 字樣，但功能對應 Ctrl；三指上滑與左右滑則對應 Win+Tab 與 Win+Ctrl+←／→。</p></div>
           </details>
           <details class="faq-item reveal">
             <summary>第一次連上但看不到畫面，或點了沒反應？</summary>
-            <div class="faq-body"><p>macOS 需要到「系統設定 → 隱私與安全性」允許終端機的「螢幕與系統錄音」（擷取畫面）與「輔助使用」（滑鼠鍵盤注入），授權後要完整結束終端機再重新執行 <code>./host/start.sh</code>。Windows 請確認是在已登入的桌面啟動，且防火牆允許私人網路連線。也可以先用 <code>--test-pattern --no-input</code> 的測試模式確認連線與手勢是否正常。</p></div>
+            <div class="faq-body"><p>macOS 請到「系統設定 → 隱私與安全性 → 螢幕與系統錄音」與「輔助使用」，按「+」把 <code>/usr/local/RemoteDesk/host/bin/RDHost</code> 加入並開啟，然後在終端機執行 <code>remotedesk restart</code>。Windows 請確認是在已登入的桌面，且防火牆允許 <code>node.exe</code> 的私人網路連線。也可以用教學裡的 <code>--test-pattern --no-input</code> 測試模式在另一個連接埠先確認連線與手勢。</p></div>
           </details>
           <details class="faq-item reveal">
             <summary>有音訊、剪貼簿同步或檔案傳輸嗎？</summary>
@@ -471,15 +527,27 @@ host\start.cmd">複製</button></pre>
           </details>
           <details class="faq-item reveal">
             <summary>密碼會被儲存在手機裡嗎？</summary>
-            <div class="faq-body"><p>不會。擁有者密碼以 scrypt 雜湊存在被控端的 <code>host/device.json</code>，不會回傳給控制器；控制器只在記憶體中保留你輸入的密碼，重新整理頁面就要重新輸入，也不會寫進 localStorage／sessionStorage。若是短暫的非預期中斷，控制器才會用記憶體裡的密碼自動重連。</p></div>
+            <div class="faq-body"><p>不會。擁有者密碼以 scrypt 雜湊存在被控端的 <code>device.json</code>（macOS 在 <code>~/Library/Application Support/RemoteDesk/</code>、Windows 在 <code>%LOCALAPPDATA%\RemoteDesk\host\</code>），不會回傳給控制器或顯示在主機面板；控制器只在記憶體中保留你輸入的密碼，重新整理頁面就要重新輸入，也不會寫進 localStorage／sessionStorage。若是短暫的非預期中斷，控制器才會用記憶體裡的密碼自動重連。</p></div>
           </details>
           <details class="faq-item reveal">
             <summary>可以從另一台電腦控制我的 Mac 或 Windows 嗎？</summary>
-            <div class="faq-body"><p>可以。任何有滑鼠的電腦瀏覽器開被控端的網址，都會自動使用整頁直接控制模式。不過「我的 Tailscale 裝置」清單目前是唯讀探索，不能點擊切換控制別台電腦；要控制哪一台，就開那一台被控端印出的網址。</p></div>
+            <div class="faq-body"><p>可以。任何有滑鼠的電腦瀏覽器開被控端的網址，都會自動使用整頁直接控制模式。不過「我的 Tailscale 裝置」清單目前是唯讀探索，不能點擊切換控制別台電腦；要控制哪一台，就開那一台被控端顯示的網址。</p></div>
           </details>
           <details class="faq-item reveal">
             <summary>畫面張數不到 60 fps 怎麼辦？</summary>
-            <div class="faq-body"><p>60 fps 是目標值，實際張數會依螢幕變動、擷取尺寸、JPEG 編碼速度與網路而異，靜態畫面也可能少於 60 張。想更流暢或省流量，可以在啟動時調整 <code>--width 960</code> 或 <code>--fps 30</code>；行動網路訊號差時，降低解析度通常比降低 fps 更有感。</p></div>
+            <div class="faq-body"><p>先打開主機狀態面板，看目前 fps、最近兩分鐘走勢、CPU 與記憶體用量。60 fps 是目標值，實際張數會依螢幕變動、擷取尺寸、JPEG 編碼速度與網路而異，靜態畫面也可能少於 60 張。想更流暢或省流量，可以在啟動時調整 <code>--width 960</code> 或 <code>--fps 30</code>；行動網路訊號差時，降低解析度通常比降低 fps 更有感。</p></div>
+          </details>
+          <details class="faq-item reveal">
+            <summary>主機狀態面板是什麼？其他裝置看得到嗎？</summary>
+            <div class="faq-body"><p>面板是被控端內建的唯讀本機網頁（<code>http://127.0.0.1:8080/panel/</code>），只聽本機迴圈位址，區網、手機與 Tailscale Serve 都無法開啟（非本機請求一律回 404），也不會顯示或傳送密碼。macOS 用「遠端桌面 面板」App 或 <code>remotedesk panel</code> 開啟；Windows 雙擊桌面「遠端桌面 面板」捷徑。</p></div>
+          </details>
+          <details class="faq-item reveal">
+            <summary>安裝檔為什麼會被系統警告？</summary>
+            <div class="faq-body"><p>兩個平台的安裝檔目前都沒有付費的程式碼簽章（macOS 沒有 Apple Developer ID、Windows 沒有程式碼簽章憑證），所以 macOS 的 Gatekeeper 與 Windows 的 SmartScreen 可能提示未知的開發者。macOS 請在 <code>.pkg</code> 上按右鍵 →「打開」；Windows 請按「更多資訊」→「仍要執行」。介意時可先用下載資料夾的 <code>SHA256SUMS.txt</code> 核對 SHA-256。</p></div>
+          </details>
+          <details class="faq-item reveal">
+            <summary>要怎麼更新或解除安裝？</summary>
+            <div class="faq-body"><p>更新：直接下載新版安裝檔再安裝一次。macOS 重新執行 <code>.pkg</code> 即可；Windows 執行新版 Setup.exe 會先靜默移除舊版再覆蓋，但保留擁有者設定。擁有者密碼不會因更新而遺失。解除安裝：macOS 在終端機執行 <code>sudo remotedesk uninstall</code>（會停止被控端並移除程式、面板 App、LaunchAgent 與使用者設定）；Windows 到「設定 → 應用程式 → 已安裝的應用程式」選「遠端桌面 被控端」，或執行 <code>%LOCALAPPDATA%\RemoteDesk\uninstall.exe</code>，可選擇是否一併刪除 <code>device.json</code>。</p></div>
           </details>
         </div>
       </div>
@@ -500,6 +568,7 @@ host\start.cmd">複製</button></pre>
       <nav class="footer-links" aria-label="頁尾導覽">
         <a href="#features">功能特色</a>
         <a href="#how">操作方式</a>
+        <a href="#panel">主機面板</a>
         <a href="#guide">使用教學</a>
         <a href="#security">安全機制</a>
         <a href="#faq">常見問題</a>
