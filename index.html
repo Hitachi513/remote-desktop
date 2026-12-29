@@ -7,7 +7,7 @@
   <meta name="description" content="不用安裝手機 App。打開瀏覽器就能看到並操作你的 Mac 或 Windows 電腦：觸控板手勢、快捷鍵面板、中文輸入、電腦整頁直接控制，支援同 Wi-Fi 與 Tailscale 外出連線。macOS 與 Windows 一鍵安裝檔，安裝後自動部署、背景啟動，內建主機狀態面板。免費下載。">
   <meta name="theme-color" content="#05060a">
   <meta property="og:title" content="遠端桌面 — 用手機瀏覽器操作你的 Mac 與 Windows">
-  <meta property="og:description" content="手機免安裝 App。打開瀏覽器就能直接操作 Mac 與 Windows：手勢、快捷鍵、鍵盤與滾輪。v0.7.0 提供 macOS／Windows 完整安裝檔，自動部署並內建主機狀態面板。">
+  <meta property="og:description" content="手機免安裝 App。打開瀏覽器就能直接操作 Mac 與 Windows：手勢、快捷鍵、鍵盤與滾輪。v0.7.1 提供 macOS／Windows 完整安裝檔，自動部署並內建主機狀態面板。">
   <meta property="og:type" content="website">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="style.css">
@@ -48,13 +48,13 @@
       <div class="hero-glow" aria-hidden="true"></div>
       <div class="container hero-grid">
         <div class="hero-copy">
-          <p class="hero-eyebrow"><span class="pulse-dot" aria-hidden="true"></span> v0.7.0・macOS＋Windows 一鍵安裝檔</p>
+          <p class="hero-eyebrow"><span class="pulse-dot" aria-hidden="true"></span> v0.7.1・macOS＋Windows 一鍵安裝檔</p>
           <h1>手機打開瀏覽器，<br><span class="grad">直接操作你的電腦。</span></h1>
           <p class="lead">不用安裝手機 App。下載完整安裝檔，雙擊安裝就自動部署並在背景啟動被控端；打開瀏覽器就能看到 Mac 或 Windows 的即時畫面——觸控板手勢、鍵盤、快捷鍵與滾輪，全部在掌心裡完成。</p>
           <div class="hero-actions">
             <a class="btn btn-primary btn-lg" href="#download">
               <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 20h16"/></svg>
-              免費下載 v0.7.0
+              免費下載 v0.7.1
             </a>
             <a class="btn btn-ghost btn-lg" href="#guide">
               看使用教學
@@ -336,7 +336,7 @@
             <article class="step reveal">
               <span class="step-num">STEP 01</span>
               <h3>下載並執行安裝程式</h3>
-              <p>需要 Windows 10／11（64 位元，已登入桌面工作階段）。雙擊 <code>RemoteDesk-Setup-0.7.0.exe</code> 照著畫面完成安裝：不需要系統管理員權限，被控端與內建 Node.js runtime 會安裝到 <code>%LOCALAPPDATA%\RemoteDesk</code>，並自動設定登入 Windows 時在背景啟動，同時在桌面與開始功能表建立「遠端桌面 面板」捷徑。</p>
+              <p>需要 Windows 10／11（64 位元，已登入桌面工作階段）。雙擊 <code>RemoteDesk-Setup-0.7.1.exe</code> 照著畫面完成安裝：不需要系統管理員權限，被控端與內建 Node.js runtime 會安裝到 <code>%LOCALAPPDATA%\RemoteDesk</code>，並自動設定登入 Windows 時在背景啟動，同時在桌面與開始功能表建立「遠端桌面 面板」捷徑。</p>
               <p>安裝程式沒有付費的程式碼簽章，SmartScreen 可能顯示「Windows 已保護您的電腦」：按「更多資訊」→「仍要執行」。第一次啟動時防火牆若詢問是否允許 <code>node.exe</code>，請勾選「私人網路」並按「允許存取」。</p>
             </article>
 
@@ -450,11 +450,11 @@
                 <li>未含 Apple Developer ID 簽章：首次開啟請在 <code>.pkg</code> 上按右鍵 →「打開」，再到「隱私與安全性」允許 RDHost 的螢幕與系統錄音、輔助使用</li>
               </ul>
               <div class="os-actions">
-                <a class="btn btn-primary btn-lg" href="downloads/RemoteDesk-0.7.0-macOS-arm64.pkg" download="RemoteDesk-0.7.0-macOS-arm64.pkg" data-download>
+                <a class="btn btn-primary btn-lg" href="downloads/RemoteDesk-0.7.1-macOS-arm64.pkg" download="RemoteDesk-0.7.1-macOS-arm64.pkg" data-download>
                   <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 20h16"/></svg>
                   下載 macOS 版 <span class="dl-size">Apple 晶片・PKG・41.0 MB</span>
                 </a>
-                <a class="btn btn-ghost os-alt-btn" href="downloads/RemoteDesk-0.7.0-macOS-x64.pkg" download="RemoteDesk-0.7.0-macOS-x64.pkg" data-download>
+                <a class="btn btn-ghost os-alt-btn" href="downloads/RemoteDesk-0.7.1-macOS-x64.pkg" download="RemoteDesk-0.7.1-macOS-x64.pkg" data-download>
                   <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 20h16"/></svg>
                   Intel Mac 版（x64）<span class="dl-size">PKG・42.4 MB</span>
                 </a>
@@ -475,7 +475,7 @@
                 <li>桌面與開始功能表新增「遠端桌面 面板」捷徑；未含付費程式碼簽章，SmartScreen 提示時請按「更多資訊」→「仍要執行」</li>
               </ul>
               <div class="os-actions">
-                <a class="btn btn-primary btn-lg" href="downloads/RemoteDesk-Setup-0.7.0.exe" download="RemoteDesk-Setup-0.7.0.exe" data-download>
+                <a class="btn btn-primary btn-lg" href="downloads/RemoteDesk-Setup-0.7.1.exe" download="RemoteDesk-Setup-0.7.1.exe" data-download>
                   <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 20h16"/></svg>
                   下載 Windows 版 <span class="dl-size">Setup.exe・35.9 MB</span>
                 </a>
@@ -484,12 +484,12 @@
           </div>
 
           <div class="download-meta">
-            <div><span>macOS arm64</span><code>RemoteDesk-0.7.0-macOS-arm64.pkg・41.0 MB（41,006,743 bytes）</code></div>
-            <div class="hash"><span>SHA-256</span><code>2154e1a63dbe9155782c2eedce50b2f32465c0218b6a06cd4a0dad1c81430019</code><button class="copy-btn" type="button" data-copy-text="2154e1a63dbe9155782c2eedce50b2f32465c0218b6a06cd4a0dad1c81430019">複製</button></div>
-            <div><span>macOS x64</span><code>RemoteDesk-0.7.0-macOS-x64.pkg・42.4 MB（42,444,997 bytes）</code></div>
-            <div class="hash"><span>SHA-256</span><code>ac80914a83a10c1c4cec2da8a78a30dcfb010b6a2eddf32ea2cf44ebc272d415</code><button class="copy-btn" type="button" data-copy-text="ac80914a83a10c1c4cec2da8a78a30dcfb010b6a2eddf32ea2cf44ebc272d415">複製</button></div>
-            <div><span>Windows x64</span><code>RemoteDesk-Setup-0.7.0.exe・35.9 MB（35,886,422 bytes）</code></div>
-            <div class="hash"><span>SHA-256</span><code>aad27d55e1e31e0f75abf97d7970bd68a44f47a778acc990571121fd8415d472</code><button class="copy-btn" type="button" data-copy-text="aad27d55e1e31e0f75abf97d7970bd68a44f47a778acc990571121fd8415d472">複製</button></div>
+            <div><span>macOS arm64</span><code>RemoteDesk-0.7.1-macOS-arm64.pkg・41.0 MB（41,001,655 bytes）</code></div>
+            <div class="hash"><span>SHA-256</span><code>8f9a2c0f35adb43a709609ca9c2e0d8e63ae0ac44740b41101b758acb5d19034</code><button class="copy-btn" type="button" data-copy-text="8f9a2c0f35adb43a709609ca9c2e0d8e63ae0ac44740b41101b758acb5d19034">複製</button></div>
+            <div><span>macOS x64</span><code>RemoteDesk-0.7.1-macOS-x64.pkg・42.4 MB（42,441,848 bytes）</code></div>
+            <div class="hash"><span>SHA-256</span><code>e7c90ff1019f1fb5d39e05acb03a8993bf0596b7bec7ccdb6f563b591a65d54c</code><button class="copy-btn" type="button" data-copy-text="e7c90ff1019f1fb5d39e05acb03a8993bf0596b7bec7ccdb6f563b591a65d54c">複製</button></div>
+            <div><span>Windows x64</span><code>RemoteDesk-Setup-0.7.1.exe・35.9 MB（35,884,304 bytes）</code></div>
+            <div class="hash"><span>SHA-256</span><code>397207d0aaf1bb18964dbd6f5318652d1703162f0e90de6bc83eb48bf5841fe3</code><button class="copy-btn" type="button" data-copy-text="397207d0aaf1bb18964dbd6f5318652d1703162f0e90de6bc83eb48bf5841fe3">複製</button></div>
           </div>
           <p class="download-note">三個檔案都是完整安裝程式（不是壓縮檔），內含被控端程式、Node.js runtime 與主機狀態面板。macOS 依晶片選擇 arm64 或 x64；兩個平台的安裝檔目前都沒有付費程式碼簽章，首次開啟請依上方教學通過 Gatekeeper／SmartScreen 提示。校驗檔 <a href="downloads/SHA256SUMS.txt">SHA256SUMS.txt</a> 也放在下載資料夾，可在終端機用 <code>shasum -a 256 -c SHA256SUMS.txt</code> 核對。</p>
         </div>
