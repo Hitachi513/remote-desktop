@@ -118,12 +118,12 @@
   }
   const os = detectOS();
   if (os) {
-    const card = document.querySelector('.os-card[data-os="' + os + '"]');
-    if (card) {
+    // 下載區與專用卸載區都有 .os-card，全部標記並顯示徽章
+    $$('.os-card[data-os="' + os + '"]').forEach((card) => {
       card.classList.add('detected');
       const badge = card.querySelector('.os-badge');
       if (badge) badge.hidden = false;
-    }
+    });
     if (!userPickedTab) selectTab(os, false);
   }
 

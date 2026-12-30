@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>遠端桌面 — 用手機瀏覽器操作你的 Mac 與 Windows</title>
-  <meta name="description" content="不用安裝手機 App。打開瀏覽器就能看到並操作你的 Mac 或 Windows 電腦：觸控板手勢、快捷鍵面板、中文輸入、電腦整頁直接控制，支援同 Wi-Fi 與 Tailscale 外出連線。macOS 與 Windows 一鍵安裝檔，安裝後自動部署、背景啟動；macOS 內建本機狀態面板，Windows 附原生「主機中心」桌面 App。免費下載。">
+  <meta name="description" content="不用安裝手機 App。打開瀏覽器就能看到並操作你的 Mac 或 Windows 電腦：觸控板手勢、快捷鍵面板、中文輸入、電腦整頁直接控制，支援同 Wi-Fi 與 Tailscale 外出連線。macOS 與 Windows 一鍵安裝檔，安裝後自動部署、背景啟動；macOS 內建本機狀態面板，Windows 附原生「主機中心」桌面 App。免費下載，另提供 macOS／Windows 專用卸載程式。">
   <meta name="theme-color" content="#05060a">
   <meta property="og:title" content="遠端桌面 — 用手機瀏覽器操作你的 Mac 與 Windows">
-  <meta property="og:description" content="手機免安裝 App。打開瀏覽器就能直接操作 Mac 與 Windows：手勢、快捷鍵、鍵盤與滾輪。v0.7.2 提供 macOS／Windows 完整安裝檔，自動部署；Windows 版內含原生「遠端桌面 主機中心」桌面 App。">
+  <meta property="og:description" content="手機免安裝 App。打開瀏覽器就能直接操作 Mac 與 Windows：手勢、快捷鍵、鍵盤與滾輪。v0.7.3 提供 macOS／Windows 完整安裝檔與專用卸載程式；Windows 版內含原生「遠端桌面 主機中心」桌面 App。">
   <meta property="og:type" content="website">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="style.css">
@@ -33,6 +33,7 @@
         <a href="#panel">主機中心</a>
         <a href="#guide">使用教學</a>
         <a href="#security">安全機制</a>
+        <a href="#uninstall">解除安裝</a>
         <a href="#faq">常見問題</a>
       </nav>
       <a class="btn btn-primary btn-small header-cta" href="#download">
@@ -48,20 +49,20 @@
       <div class="hero-glow" aria-hidden="true"></div>
       <div class="container hero-grid">
         <div class="hero-copy">
-          <p class="hero-eyebrow"><span class="pulse-dot" aria-hidden="true"></span> v0.7.2・macOS＋Windows 一鍵安裝檔・Windows 原生主機中心 App</p>
+          <p class="hero-eyebrow"><span class="pulse-dot" aria-hidden="true"></span> v0.7.3・macOS＋Windows 一鍵安裝檔・Windows 原生主機中心 App・專用卸載程式</p>
           <h1>手機打開瀏覽器，<br><span class="grad">直接操作你的電腦。</span></h1>
           <p class="lead">不用安裝手機 App。下載完整安裝檔，雙擊安裝就自動部署並在背景啟動被控端；打開瀏覽器就能看到 Mac 或 Windows 的即時畫面——觸控板手勢、鍵盤、快捷鍵與滾輪，全部在掌心裡完成。</p>
           <div class="hero-actions">
             <a class="btn btn-primary btn-lg" href="#download">
               <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 20h16"/></svg>
-              免費下載 v0.7.2
+              免費下載 v0.7.3
             </a>
             <a class="btn btn-ghost btn-lg" href="#guide">
               看使用教學
               <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m0 0-5.5-5.5M19 12l-5.5 5.5"/></svg>
             </a>
           </div>
-          <p class="hero-meta">macOS 安裝檔（.pkg：Apple 晶片／Intel）・Windows 安裝程式（Setup.exe，附原生主機中心 App）・內建 Node.js runtime・約 36–42 MB</p>
+          <p class="hero-meta">macOS 安裝檔（.pkg：Apple 晶片／Intel）・Windows 安裝程式（Setup.exe，附原生主機中心 App）・內建 Node.js runtime・約 36–42 MB・另附專用卸載程式</p>
           <ul class="hero-chips" aria-label="重點特色">
             <li>60 fps</li>
             <li>手機觸控板</li>
@@ -322,7 +323,7 @@
           </div>
           <div class="guide-note reveal">
             <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.5h.01"/></svg>
-            <span><strong>常用指令：</strong><code>remotedesk status</code> 看狀態、<code>remotedesk logs</code> 看日誌、<code>remotedesk panel</code> 開面板、<code>remotedesk restart</code> 重新啟動、<code>remotedesk serve</code> 開通固定 HTTPS。解除安裝請執行 <code>sudo remotedesk uninstall</code>，會一併移除程式、面板 App、LaunchAgent 與使用者設定。</span>
+            <span><strong>常用指令：</strong><code>remotedesk status</code> 看狀態、<code>remotedesk logs</code> 看日誌、<code>remotedesk panel</code> 開面板、<code>remotedesk restart</code> 重新啟動、<code>remotedesk serve</code> 開通固定 HTTPS。解除安裝可下載 <a href="#uninstall">macOS 專用卸載程式</a>，或在終端機執行 <code>sudo remotedesk uninstall</code>，都會移除程式、面板 App、LaunchAgent 與使用者設定（含 <code>device.json</code> 與擁有者密碼）。</span>
           </div>
           <div class="guide-note reveal">
             <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.5h.01"/></svg>
@@ -336,7 +337,7 @@
             <article class="step reveal">
               <span class="step-num">STEP 01</span>
               <h3>下載並執行安裝程式</h3>
-              <p>需要 Windows 10／11（64 位元，已登入桌面工作階段）。雙擊 <code>RemoteDesk-Setup-0.7.2.exe</code> 照著畫面完成安裝：不需要系統管理員權限，被控端、內建 Node.js runtime 與原生「遠端桌面 主機中心」桌面 App 會安裝到 <code>%LOCALAPPDATA%\RemoteDesk</code>，並自動設定登入 Windows 時在背景啟動，同時在桌面與開始功能表建立「遠端桌面」捷徑（開啟主機中心 App）。</p>
+              <p>需要 Windows 10／11（64 位元，已登入桌面工作階段）。雙擊 <code>RemoteDesk-Setup-0.7.3.exe</code> 照著畫面完成安裝：不需要系統管理員權限，被控端、內建 Node.js runtime 與原生「遠端桌面 主機中心」桌面 App 會安裝到 <code>%LOCALAPPDATA%\RemoteDesk</code>，並自動設定登入 Windows 時在背景啟動，同時在桌面與開始功能表建立「遠端桌面」捷徑（開啟主機中心 App）。</p>
               <p>安裝程式沒有付費的程式碼簽章，SmartScreen 可能顯示「Windows 已保護您的電腦」：按「更多資訊」→「仍要執行」。第一次啟動時防火牆若詢問是否允許 <code>node.exe</code>，請勾選「私人網路」並按「允許存取」。</p>
             </article>
 
@@ -361,7 +362,7 @@
           </div>
           <div class="guide-note reveal">
             <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.5h.01"/></svg>
-            <span><strong>Windows 小提醒：</strong>被控端必須在已登入的桌面啟動；UAC 提示、鎖定／登入畫面與 <code>Ctrl+Alt+Del</code> 無法由遠端控制，目標視窗是管理員權限時被控端也要以管理員身分啟動。安全試玩可用 <code>"%LOCALAPPDATA%\RemoteDesk\runtime\node.exe" "%LOCALAPPDATA%\RemoteDesk\host\server.js" --port 8099 --test-pattern --no-input --device-file "%TEMP%\rd-test.json"</code>。解除安裝可從「設定 → 應用程式 → 已安裝的應用程式」選「遠端桌面 被控端」，或執行 <code>%LOCALAPPDATA%\RemoteDesk\uninstall.exe</code>。</span>
+            <span><strong>Windows 小提醒：</strong>被控端必須在已登入的桌面啟動；UAC 提示、鎖定／登入畫面與 <code>Ctrl+Alt+Del</code> 無法由遠端控制，目標視窗是管理員權限時被控端也要以管理員身分啟動。安全試玩可用 <code>"%LOCALAPPDATA%\RemoteDesk\runtime\node.exe" "%LOCALAPPDATA%\RemoteDesk\host\server.js" --port 8099 --test-pattern --no-input --device-file "%TEMP%\rd-test.json"</code>。解除安裝可下載 <a href="#uninstall">Windows 專用卸載程式</a>（雙擊即完整移除），或從「設定 → 應用程式 → 已安裝的應用程式」選「遠端桌面 被控端」、或執行 <code>%LOCALAPPDATA%\RemoteDesk\uninstall.exe</code>。</span>
           </div>
         </div>
 
@@ -431,7 +432,7 @@
           <div class="download-head">
             <p class="eyebrow">DOWNLOAD・免費下載</p>
             <h2>準備好把電腦放進口袋了嗎？</h2>
-            <p class="lead">依你的電腦選擇完整安裝檔：macOS 是 <code>.pkg</code>、Windows 是 <code>Setup.exe</code>。雙擊安裝就會自動部署被控端與內建 Node.js runtime，並在背景啟動、登入後自動啟動；macOS 附本機「遠端桌面 面板」App，Windows 附原生「遠端桌面 主機中心」桌面 App。不需要另外安裝 Node.js，也不用解壓縮。</p>
+            <p class="lead">依你的電腦選擇完整安裝檔：macOS 是 <code>.pkg</code>、Windows 是 <code>Setup.exe</code>。雙擊安裝就會自動部署被控端與內建 Node.js runtime，並在背景啟動、登入後自動啟動；macOS 附本機「遠端桌面 面板」App，Windows 附原生「遠端桌面 主機中心」桌面 App。不需要另外安裝 Node.js，也不用解壓縮。之後想完整移除，下方另有 <a href="#uninstall">macOS／Windows 專用卸載程式</a>。</p>
           </div>
 
           <div class="os-cards">
@@ -449,11 +450,11 @@
                 <li>未含 Apple Developer ID 簽章：首次開啟請在 <code>.pkg</code> 上按右鍵 →「打開」，再到「隱私與安全性」允許 RDHost 的螢幕與系統錄音、輔助使用</li>
               </ul>
               <div class="os-actions">
-                <a class="btn btn-primary btn-lg" href="downloads/RemoteDesk-0.7.2-macOS-arm64.pkg" download="RemoteDesk-0.7.2-macOS-arm64.pkg" data-download>
+                <a class="btn btn-primary btn-lg" href="downloads/RemoteDesk-0.7.3-macOS-arm64.pkg" download="RemoteDesk-0.7.3-macOS-arm64.pkg" data-download>
                   <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 20h16"/></svg>
                   下載 macOS 版 <span class="dl-size">Apple 晶片・PKG・41.0 MB</span>
                 </a>
-                <a class="btn btn-ghost os-alt-btn" href="downloads/RemoteDesk-0.7.2-macOS-x64.pkg" download="RemoteDesk-0.7.2-macOS-x64.pkg" data-download>
+                <a class="btn btn-ghost os-alt-btn" href="downloads/RemoteDesk-0.7.3-macOS-x64.pkg" download="RemoteDesk-0.7.3-macOS-x64.pkg" data-download>
                   <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 20h16"/></svg>
                   Intel Mac 版（x64）<span class="dl-size">PKG・42.4 MB</span>
                 </a>
@@ -474,7 +475,7 @@
                 <li>桌面與開始功能表新增「遠端桌面」捷徑，開啟原生主機中心 App（系統匣常駐、關閉視窗仍繼續監看被控端）；未含付費程式碼簽章，SmartScreen 提示時請按「更多資訊」→「仍要執行」</li>
               </ul>
               <div class="os-actions">
-                <a class="btn btn-primary btn-lg" href="downloads/RemoteDesk-Setup-0.7.2.exe" download="RemoteDesk-Setup-0.7.2.exe" data-download>
+                <a class="btn btn-primary btn-lg" href="downloads/RemoteDesk-Setup-0.7.3.exe" download="RemoteDesk-Setup-0.7.3.exe" data-download>
                   <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 20h16"/></svg>
                   下載 Windows 版 <span class="dl-size">Setup.exe・36.0 MB・原生 App</span>
                 </a>
@@ -483,14 +484,86 @@
           </div>
 
           <div class="download-meta">
-            <div><span>macOS arm64</span><code>RemoteDesk-0.7.2-macOS-arm64.pkg・41.0 MB（41,001,632 bytes）</code></div>
-            <div class="hash"><span>SHA-256</span><code>b213d5261228bcfb6025b2f28d66ec06beb04b19c2cf8892e8ba9a6b0fbf056f</code><button class="copy-btn" type="button" data-copy-text="b213d5261228bcfb6025b2f28d66ec06beb04b19c2cf8892e8ba9a6b0fbf056f">複製</button></div>
-            <div><span>macOS x64</span><code>RemoteDesk-0.7.2-macOS-x64.pkg・42.4 MB（42,441,848 bytes）</code></div>
-            <div class="hash"><span>SHA-256</span><code>1b3d1597dd25ead2f5f22368032c9d6af8fd9331e54caf39c2f2f5a1380f4449</code><button class="copy-btn" type="button" data-copy-text="1b3d1597dd25ead2f5f22368032c9d6af8fd9331e54caf39c2f2f5a1380f4449">複製</button></div>
-            <div><span>Windows x64</span><code>RemoteDesk-Setup-0.7.2.exe・36.0 MB（36,016,138 bytes）</code></div>
-            <div class="hash"><span>SHA-256</span><code>7739492f254a84ab56a53a6029007e786c585e5232d11db6c9b075bd767040d9</code><button class="copy-btn" type="button" data-copy-text="7739492f254a84ab56a53a6029007e786c585e5232d11db6c9b075bd767040d9">複製</button></div>
+            <div><span>macOS arm64</span><code>RemoteDesk-0.7.3-macOS-arm64.pkg・41.0 MB（41,008,617 bytes）</code></div>
+            <div class="hash"><span>SHA-256</span><code>2ebb4b23181f1ed69d4bb119fb5dcb824adbabcb838dba6d108dc364fe0b108d</code><button class="copy-btn" type="button" data-copy-text="2ebb4b23181f1ed69d4bb119fb5dcb824adbabcb838dba6d108dc364fe0b108d">複製</button></div>
+            <div><span>macOS x64</span><code>RemoteDesk-0.7.3-macOS-x64.pkg・42.4 MB（42,447,883 bytes）</code></div>
+            <div class="hash"><span>SHA-256</span><code>b09770164cf622b8c88e0ada02437b461782961c69c8c4555911abe54ee3af0d</code><button class="copy-btn" type="button" data-copy-text="b09770164cf622b8c88e0ada02437b461782961c69c8c4555911abe54ee3af0d">複製</button></div>
+            <div><span>Windows x64</span><code>RemoteDesk-Setup-0.7.3.exe・36.0 MB（36,022,331 bytes）</code></div>
+            <div class="hash"><span>SHA-256</span><code>ef74fbf82f3f7f9c0dc42d854453e92a7e5ad1c4af364cf965465962d93ceb4e</code><button class="copy-btn" type="button" data-copy-text="ef74fbf82f3f7f9c0dc42d854453e92a7e5ad1c4af364cf965465962d93ceb4e">複製</button></div>
           </div>
-          <p class="download-note">三個檔案都是完整安裝程式（不是壓縮檔），內含被控端程式、Node.js runtime 與主機中心（macOS 為「遠端桌面 面板」App，Windows 為原生「遠端桌面 主機中心」桌面 App）。macOS 依晶片選擇 arm64 或 x64；兩個平台的安裝檔目前都沒有付費程式碼簽章，首次開啟請依上方教學通過 Gatekeeper／SmartScreen 提示。校驗檔 <a href="downloads/SHA256SUMS.txt">SHA256SUMS.txt</a> 也放在下載資料夾，可在終端機用 <code>shasum -a 256 -c SHA256SUMS.txt</code> 核對。</p>
+          <p class="download-note">三個檔案都是完整安裝程式（不是壓縮檔），內含被控端程式、Node.js runtime 與主機中心（macOS 為「遠端桌面 面板」App，Windows 為原生「遠端桌面 主機中心」桌面 App）。macOS 依晶片選擇 arm64 或 x64；兩個平台的安裝檔（以及下方兩個專用卸載程式）目前都沒有付費程式碼簽章，首次開啟請依上方教學通過 Gatekeeper／SmartScreen 提示。校驗檔 <a href="downloads/SHA256SUMS.txt">SHA256SUMS.txt</a> 也放在下載資料夾，內含五個檔案的 SHA-256，可在終端機用 <code>shasum -a 256 -c SHA256SUMS.txt</code> 核對。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== UNINSTALL ===================== -->
+    <section class="section section-alt uninstall-section" id="uninstall">
+      <div class="container">
+        <div class="download-card uninstall-card reveal">
+          <div class="uninstall-head">
+            <p class="eyebrow">UNINSTALL・專用卸載程式</p>
+            <h2>不再使用時，雙擊一次完整移除。</h2>
+            <p class="lead">官網提供 macOS 與 Windows 專用卸載程式：不用記指令，雙擊就能停止被控端、移除程式與面板 App／主機中心 App、清除登入自動啟動、捷徑與「應用程式與功能」登錄項目，並一併刪除 <code>device.json</code>（擁有者密碼與裝置設定）。</p>
+          </div>
+
+          <div class="uninstall-warn" role="note">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 2.8 19.5h18.4z"/><path d="M12 9.5v4.5M12 17h.01"/></svg>
+            <div><strong>刪除前請注意：</strong>擁有者密碼與裝置設定（<code>device.json</code>）會一併刪除且無法復原，之後重新安裝需要重新設定擁有者。<strong>Tailscale 本身與既有 Serve 的 <code>/rd</code> 路徑不會被更動</strong>，若不再使用請自行執行 <code>tailscale serve --https=443 --set-path=/rd off</code>；桌面上的原始碼資料夾也不會被刪除。</div>
+          </div>
+
+          <div class="os-cards">
+            <article class="os-card uninstall-os" data-os="mac">
+              <div class="os-top">
+                <span class="os-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="11" rx="2"/><path d="M2 19h20M9 19h6"/></svg>
+                </span>
+                <h3>macOS 專用卸載程式 <span class="os-badge" hidden>偵測到你的系統</span></h3>
+              </div>
+              <p class="os-desc">原生 <code>.pkg</code> 封裝的專用卸載程式（只含指令碼、沒有大型 payload，約 5.5 KB）：雙擊後在「安裝程式」確認警告並輸入管理員密碼，就會以 root 完整移除這台 Mac 上安裝的遠端桌面被控端。</p>
+              <ul class="os-req">
+                <li>停止被控端與 <code>RDHost</code> 螢幕擷取 helper，並卸載登入時自動啟動的 LaunchAgent</li>
+                <li>刪除 <code>/usr/local/RemoteDesk</code>、<code>/usr/local/bin/remotedesk</code> 與 <code>/Applications/遠端桌面 面板.app</code></li>
+                <li>刪除所有使用者的 <code>~/Library/LaunchAgents/com.remotedesk.host.plist</code>、<code>~/Library/Application Support/RemoteDesk</code>（含 <code>device.json</code> 與擁有者密碼）與 <code>~/Library/Logs/RemoteDesk</code>，並移除 <code>com.remotedesk.pkg</code> 安裝收據</li>
+                <li>未含 Developer ID 簽章：首次開啟請在 <code>.pkg</code> 上按右鍵 →「打開」；不會更動 Tailscale Serve 或原始碼資料夾</li>
+              </ul>
+              <div class="os-actions">
+                <a class="btn btn-danger btn-lg" href="downloads/RemoteDesk-Uninstaller-0.7.3.pkg" download="RemoteDesk-Uninstaller-0.7.3.pkg" data-download>
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 20h16"/></svg>
+                  下載 macOS 卸載程式 <span class="dl-size">PKG・5.5 KB</span>
+                </a>
+              </div>
+            </article>
+
+            <article class="os-card uninstall-os" data-os="win">
+              <div class="os-top">
+                <span class="os-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 5.5 10.5 4.5v7H3.5zM13 4.2 20.5 3v8.5H13zM3.5 12.5h7v7L3.5 18.5zM13 12.5h7.5V21L13 19.8z"/></svg>
+                </span>
+                <h3>Windows 專用卸載程式 <span class="os-badge" hidden>偵測到你的系統</span></h3>
+              </div>
+              <p class="os-desc">獨立的 Windows 圖形卸載程式（免系統管理員權限，約 0.4 MB）：雙擊執行後會先停止執行中的主機中心 App、被控端與 <code>RDHost.exe</code>，再完整移除目前使用者帳戶的安裝。</p>
+              <ul class="os-req">
+                <li>關閉原生「遠端桌面 主機中心」App、被控端與 <code>RDHost.exe</code> 螢幕擷取 helper</li>
+                <li>先執行原安裝的 <code>uninstall.exe /S</code> 清理自己的登錄與捷徑，再移除登入啟動的 Run 值、「應用程式與功能」登錄鍵、桌面與開始功能表捷徑</li>
+                <li>遞迴刪除整個 <code>%LOCALAPPDATA%\RemoteDesk</code>（含 <code>host\device.json</code>、擁有者密碼與內建 Node.js runtime）</li>
+                <li>未含付費程式碼簽章：SmartScreen 提示時請按「更多資訊」→「仍要執行」；不會更動 Tailscale Serve、其他程式或原始碼資料夾</li>
+              </ul>
+              <div class="os-actions">
+                <a class="btn btn-danger btn-lg" href="downloads/RemoteDesk-Uninstaller-0.7.3.exe" download="RemoteDesk-Uninstaller-0.7.3.exe" data-download>
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 20h16"/></svg>
+                  下載 Windows 卸載程式 <span class="dl-size">EXE・0.4 MB</span>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <div class="download-meta uninstall-meta">
+            <div><span>macOS 卸載</span><code>RemoteDesk-Uninstaller-0.7.3.pkg・5.5 KB（5,516 bytes）</code></div>
+            <div class="hash"><span>SHA-256</span><code>41dc15807ae648facafa680d97ce77e6051568da6febcbf2f1ba038f24919bff</code><button class="copy-btn" type="button" data-copy-text="41dc15807ae648facafa680d97ce77e6051568da6febcbf2f1ba038f24919bff">複製</button></div>
+            <div><span>Windows 卸載</span><code>RemoteDesk-Uninstaller-0.7.3.exe・0.4 MB（433,821 bytes）</code></div>
+            <div class="hash"><span>SHA-256</span><code>3563f6383fe8de82930ca4d9f8d78add069aec544748afd5f38f08dec89c5a48</code><button class="copy-btn" type="button" data-copy-text="3563f6383fe8de82930ca4d9f8d78add069aec544748afd5f38f08dec89c5a48">複製</button></div>
+          </div>
+          <p class="download-note">卸載程式只會移除「遠端桌面」相關檔案，不會更動 Tailscale、其他程式或工作區的原始碼資料夾；兩個檔案同樣列在 <a href="downloads/SHA256SUMS.txt">SHA256SUMS.txt</a>。偏好指令的話，macOS 也可執行 <code>sudo remotedesk uninstall</code>、Windows 可從「設定 → 應用程式」選「遠端桌面 被控端」執行原安裝的 <code>uninstall.exe</code>（原安裝的卸載程式可選擇是否保留 <code>device.json</code>；專用卸載程式則一律完整刪除）。</p>
         </div>
       </div>
     </section>
@@ -542,11 +615,15 @@
           </details>
           <details class="faq-item reveal">
             <summary>安裝檔為什麼會被系統警告？</summary>
-            <div class="faq-body"><p>兩個平台的安裝檔目前都沒有付費的程式碼簽章（macOS 沒有 Apple Developer ID、Windows 沒有程式碼簽章憑證），所以 macOS 的 Gatekeeper 與 Windows 的 SmartScreen 可能提示未知的開發者。macOS 請在 <code>.pkg</code> 上按右鍵 →「打開」；Windows 請按「更多資訊」→「仍要執行」。介意時可先用下載資料夾的 <code>SHA256SUMS.txt</code> 核對 SHA-256。</p></div>
+            <div class="faq-body"><p>兩個平台的安裝檔與專用卸載程式目前都沒有付費的程式碼簽章（macOS 沒有 Apple Developer ID、Windows 沒有程式碼簽章憑證），所以 macOS 的 Gatekeeper 與 Windows 的 SmartScreen 可能提示未知的開發者。macOS 請在 <code>.pkg</code> 上按右鍵 →「打開」；Windows 請按「更多資訊」→「仍要執行」。介意時可先用下載資料夾的 <code>SHA256SUMS.txt</code> 核對 SHA-256。</p></div>
           </details>
           <details class="faq-item reveal">
             <summary>要怎麼更新或解除安裝？</summary>
-            <div class="faq-body"><p>更新：直接下載新版安裝檔再安裝一次。macOS 重新執行 <code>.pkg</code> 即可；Windows 執行新版 Setup.exe 會先靜默移除舊版再覆蓋，但保留擁有者設定，並把舊版桌面「遠端桌面 面板」捷徑清掉、換成原生「遠端桌面」App 捷徑。擁有者密碼不會因更新而遺失。解除安裝：macOS 在終端機執行 <code>sudo remotedesk uninstall</code>（會停止被控端並移除程式、面板 App、LaunchAgent 與使用者設定）；Windows 到「設定 → 應用程式 → 已安裝的應用程式」選「遠端桌面 被控端」，或執行 <code>%LOCALAPPDATA%\RemoteDesk\uninstall.exe</code>（會先關閉主機中心 App 與被控端程序，再移除程式與捷徑），可選擇是否一併刪除 <code>device.json</code>。</p></div>
+            <div class="faq-body"><p>更新：直接下載新版安裝檔再安裝一次。macOS 重新執行 <code>.pkg</code> 即可；Windows 執行新版 Setup.exe 會先靜默移除舊版再覆蓋，但保留擁有者設定，並把舊版桌面「遠端桌面 面板」捷徑清掉、換成原生「遠端桌面」App 捷徑。擁有者密碼不會因更新而遺失。解除安裝：下載 <a href="#uninstall">專用卸載程式</a>（macOS 為 <code>RemoteDesk-Uninstaller-0.7.3.pkg</code>、Windows 為 <code>RemoteDesk-Uninstaller-0.7.3.exe</code>）雙擊執行，會停止被控端與主機中心 App、移除程式、捷徑、登入自動啟動與所有使用者設定（含 <code>device.json</code> 與擁有者密碼），但不會更動 Tailscale Serve 設定。也可改用指令：macOS 執行 <code>sudo remotedesk uninstall</code>；Windows 到「設定 → 應用程式 → 已安裝的應用程式」選「遠端桌面 被控端」或執行 <code>%LOCALAPPDATA%\RemoteDesk\uninstall.exe</code>（原安裝的卸載程式可選擇是否保留 <code>device.json</code>）。</p></div>
+          </details>
+          <details class="faq-item reveal">
+            <summary>專用卸載程式會刪除什麼？Tailscale 要自己關嗎？</summary>
+            <div class="faq-body"><p>專用卸載程式會完整移除安裝內容：macOS 刪除 <code>/usr/local/RemoteDesk</code>、<code>/usr/local/bin/remotedesk</code>、「遠端桌面 面板」App、LaunchAgent、<code>~/Library/Application Support/RemoteDesk</code>（含 <code>device.json</code>）、<code>~/Library/Logs/RemoteDesk</code> 與安裝收據；Windows 刪除 <code>%LOCALAPPDATA%\RemoteDesk</code> 整個資料夾（含 <code>host\device.json</code>）、主機中心 App、捷徑、登入啟動與解除安裝登錄值。擁有者密碼與裝置設定會一併消失且無法復原，重新安裝時要重新設定擁有者。Tailscale 本身與 Serve 設定不會被更動；既有的 <code>/rd</code> 路徑請自行執行 <code>tailscale serve --https=443 --set-path=/rd off</code> 關閉（只影響這條路徑）。</p></div>
           </details>
         </div>
       </div>
@@ -572,6 +649,7 @@
         <a href="#security">安全機制</a>
         <a href="#faq">常見問題</a>
         <a href="#download">下載</a>
+        <a href="#uninstall">解除安裝</a>
       </nav>
       <div class="footer-copy">
         <span>© 2026 遠端桌面・Remote Desk｜個人自用遠端桌面工具・靜態網站</span>
