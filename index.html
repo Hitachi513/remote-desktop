@@ -161,6 +161,24 @@
 
           <article class="feature-card reveal">
             <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="10.5" rx="2"/><path d="M2.5 18.5h19"/><path d="M12 8.5v2.8l2 1.2"/></svg>
+            </div>
+            <h3>關閉螢幕，遠端仍在線</h3>
+            <p>macOS 安全待命模式（<code>--secure-awake</code>）在插電、Tailscale 與 Serve 就緒時保持清醒，並以虛擬顯示器繼續擷取畫面；關掉顯示器或闔上上蓋，手機仍能透過固定 HTTPS 網址操作。</p>
+            <ul class="tags"><li>macOS 安全待命</li><li>虛擬顯示器擷取</li><li>關螢幕也能連</li></ul>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M7 14l3-3 2 2 4-5"/><path d="M8 21h8"/></svg>
+            </div>
+            <h3>主機中心，狀態一眼看</h3>
+            <p>macOS 有唯讀本機狀態面板，Windows 附原生「遠端桌面 主機中心」App；安全待命、虛擬顯示器、fps、最近影格與連線控制器一目了然，且只限本機開啟。</p>
+            <ul class="tags"><li>唯讀本機</li><li>macOS＋Windows</li><li>fps 走勢</li></ul>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 17a8.5 8.5 0 1 1 15 0"/><path d="m12 13 4-5"/><circle cx="12" cy="13" r="1.4" fill="currentColor" stroke="none"/><path d="M4 20h16"/></svg>
             </div>
             <h3>60 fps 目標，順暢不堆延遲</h3>
@@ -319,6 +337,7 @@
               <h3>開始控制，外出用 Tailscale</h3>
               <p>之後打開同一個網址，點一下這台電腦、輸入密碼就能連線。同 Wi-Fi 用面板或終端機顯示的區網網址；外出時讓手機連上 Tailscale，用固定 HTTPS 網址（先執行一次下面的指令開通 Tailscale Serve）或 Tailscale 直連網址。</p>
               <pre class="code-block"><code>remotedesk serve</code><button class="copy-btn" type="button" data-copy-text="remotedesk serve">複製</button></pre>
+              <p>要讓 Mac 在關閉顯示器或闔蓋後仍可遠端連線，請以 <code>--secure-awake</code> 啟動被控端：符合「已設定擁有者＋插電＋Tailscale 連線＋Serve 指向本機」時會自動保持清醒並啟用虛擬顯示器，期間只綁 <code>127.0.0.1</code>、停用訪客配對碼，請改用上面的固定 HTTPS 網址連線。</p>
             </article>
           </div>
           <div class="guide-note reveal">
@@ -456,7 +475,7 @@
                 </a>
                 <a class="btn btn-ghost os-alt-btn" href="downloads/RemoteDesk-0.7.3-macOS-x64.pkg" download="RemoteDesk-0.7.3-macOS-x64.pkg" data-download>
                   <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 20h16"/></svg>
-                  Intel Mac 版（x64）<span class="dl-size">PKG・42.4 MB</span>
+                  Intel Mac 版（x64）<span class="dl-size">PKG・42.5 MB</span>
                 </a>
               </div>
             </article>
@@ -484,10 +503,10 @@
           </div>
 
           <div class="download-meta">
-            <div><span>macOS arm64</span><code>RemoteDesk-0.7.3-macOS-arm64.pkg・41.0 MB（41,008,617 bytes）</code></div>
-            <div class="hash"><span>SHA-256</span><code>2ebb4b23181f1ed69d4bb119fb5dcb824adbabcb838dba6d108dc364fe0b108d</code><button class="copy-btn" type="button" data-copy-text="2ebb4b23181f1ed69d4bb119fb5dcb824adbabcb838dba6d108dc364fe0b108d">複製</button></div>
-            <div><span>macOS x64</span><code>RemoteDesk-0.7.3-macOS-x64.pkg・42.4 MB（42,447,883 bytes）</code></div>
-            <div class="hash"><span>SHA-256</span><code>b09770164cf622b8c88e0ada02437b461782961c69c8c4555911abe54ee3af0d</code><button class="copy-btn" type="button" data-copy-text="b09770164cf622b8c88e0ada02437b461782961c69c8c4555911abe54ee3af0d">複製</button></div>
+            <div><span>macOS arm64</span><code>RemoteDesk-0.7.3-macOS-arm64.pkg・41.0 MB（41,044,845 bytes）</code></div>
+            <div class="hash"><span>SHA-256</span><code>2c044355e0ecd227827e3825ef6b4f6e573a3634c4a2f3df34893314c6956611</code><button class="copy-btn" type="button" data-copy-text="2c044355e0ecd227827e3825ef6b4f6e573a3634c4a2f3df34893314c6956611">複製</button></div>
+            <div><span>macOS x64</span><code>RemoteDesk-0.7.3-macOS-x64.pkg・42.5 MB（42,487,741 bytes）</code></div>
+            <div class="hash"><span>SHA-256</span><code>b4766392c16a029fc8ca6f4b785fd03aaca1a338e858669ac12f8ed824d72d2a</code><button class="copy-btn" type="button" data-copy-text="b4766392c16a029fc8ca6f4b785fd03aaca1a338e858669ac12f8ed824d72d2a">複製</button></div>
             <div><span>Windows x64</span><code>RemoteDesk-Setup-0.7.3.exe・36.0 MB（36,022,331 bytes）</code></div>
             <div class="hash"><span>SHA-256</span><code>ef74fbf82f3f7f9c0dc42d854453e92a7e5ad1c4af364cf965465962d93ceb4e</code><button class="copy-btn" type="button" data-copy-text="ef74fbf82f3f7f9c0dc42d854453e92a7e5ad1c4af364cf965465962d93ceb4e">複製</button></div>
           </div>
@@ -558,8 +577,8 @@
           </div>
 
           <div class="download-meta uninstall-meta">
-            <div><span>macOS 卸載</span><code>RemoteDesk-Uninstaller-0.7.3.pkg・5.5 KB（5,516 bytes）</code></div>
-            <div class="hash"><span>SHA-256</span><code>41dc15807ae648facafa680d97ce77e6051568da6febcbf2f1ba038f24919bff</code><button class="copy-btn" type="button" data-copy-text="41dc15807ae648facafa680d97ce77e6051568da6febcbf2f1ba038f24919bff">複製</button></div>
+            <div><span>macOS 卸載</span><code>RemoteDesk-Uninstaller-0.7.3.pkg・5.5 KB（5,511 bytes）</code></div>
+            <div class="hash"><span>SHA-256</span><code>df26b5bbfa6b500d92435e8020fad5d45616e2066ca35751a27fe7203dcdbb85</code><button class="copy-btn" type="button" data-copy-text="df26b5bbfa6b500d92435e8020fad5d45616e2066ca35751a27fe7203dcdbb85">複製</button></div>
             <div><span>Windows 卸載</span><code>RemoteDesk-Uninstaller-0.7.3.exe・0.4 MB（433,821 bytes）</code></div>
             <div class="hash"><span>SHA-256</span><code>3563f6383fe8de82930ca4d9f8d78add069aec544748afd5f38f08dec89c5a48</code><button class="copy-btn" type="button" data-copy-text="3563f6383fe8de82930ca4d9f8d78add069aec544748afd5f38f08dec89c5a48">複製</button></div>
           </div>
@@ -604,6 +623,10 @@
           <details class="faq-item reveal">
             <summary>可以從另一台電腦控制我的 Mac 或 Windows 嗎？</summary>
             <div class="faq-body"><p>可以。任何有滑鼠的電腦瀏覽器開被控端的網址，都會自動使用整頁直接控制模式。不過「我的 Tailscale 裝置」清單目前是唯讀探索，不能點擊切換控制別台電腦；要控制哪一台，就開那一台被控端顯示的網址。</p></div>
+          </details>
+          <details class="faq-item reveal">
+            <summary>關閉螢幕或闔上筆電上蓋，還能遠端連線嗎？</summary>
+            <div class="faq-body"><p>macOS 可以。以 <code>--secure-awake</code>（安全待命模式）啟動被控端後，只要「已設定擁有者＋插電＋Tailscale 連線＋Serve 指向本機」全部成立，Mac 就會保持清醒並啟用虛擬顯示器繼續擷取畫面；期間被控端只綁 <code>127.0.0.1</code>、停用訪客配對碼，手機要用 Tailscale Serve 的固定 HTTPS 網址（<code>https://&lt;你的 MagicDNS 名稱&gt;/rd/</code>）連線。拔電或 Tailscale／Serve 中斷 10 秒後會自動解除並恢復正常睡眠；Windows 目前沒有安全待命模式。</p></div>
           </details>
           <details class="faq-item reveal">
             <summary>畫面張數不到 60 fps 怎麼辦？</summary>

@@ -1,5 +1,5 @@
-2ebb4b23181f1ed69d4bb119fb5dcb824adbabcb838dba6d108dc364fe0b108d  RemoteDesk-0.7.3-macOS-arm64.pkg
-b09770164cf622b8c88e0ada02437b461782961c69c8c4555911abe54ee3af0d  RemoteDesk-0.7.3-macOS-x64.pkg
+2c044355e0ecd227827e3825ef6b4f6e573a3634c4a2f3df34893314c6956611  RemoteDesk-0.7.3-macOS-arm64.pkg
+b4766392c16a029fc8ca6f4b785fd03aaca1a338e858669ac12f8ed824d72d2a  RemoteDesk-0.7.3-macOS-x64.pkg
 ef74fbf82f3f7f9c0dc42d854453e92a7e5ad1c4af364cf965465962d93ceb4e  RemoteDesk-Setup-0.7.3.exe
-41dc15807ae648facafa680d97ce77e6051568da6febcbf2f1ba038f24919bff  RemoteDesk-Uninstaller-0.7.3.pkg
+df26b5bbfa6b500d92435e8020fad5d45616e2066ca35751a27fe7203dcdbb85  RemoteDesk-Uninstaller-0.7.3.pkg
 3563f6383fe8de82930ca4d9f8d78add069aec544748afd5f38f08dec89c5a48  RemoteDesk-Uninstaller-0.7.3.exe

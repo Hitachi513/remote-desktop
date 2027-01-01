@@ -7,19 +7,19 @@
 ## 網站內容（v0.7.3）
 
 - **首頁介紹**：是什麼、能做什麼（手機橫向觸控板＋快捷鍵面板、電腦瀏覽器整頁直接控制、中文輸入、60 fps 目標、Tailscale 探索與外出連線、一鍵安裝檔與專用卸載程式）。
-- **功能特色**：六張功能卡片與操作方式比較、完整手勢對照表（含 Windows 被控端對應說明）。
+- **功能特色**：八張功能卡片（含 macOS 安全待命／關閉螢幕仍可遠端、虛擬顯示器擷取、主機中心）與操作方式比較、完整手勢對照表（含 Windows 被控端對應說明）。
 - **主機中心**：四張重點卡片與示意截圖（`assets/panel-status.png`，虛構主機名稱／IP／帳號），說明唯讀、只限本機使用，以及 macOS（本機網頁面板、「遠端桌面 面板」App、`remotedesk panel`）與 Windows（原生「遠端桌面 主機中心」桌面 App，桌面／開始功能表「遠端桌面」捷徑、系統匣常駐、關閉視窗不影響被控端）的開啟方式。
 - **使用教學**：macOS／Windows 分頁、四個步驟（下載並執行安裝檔 → 開權限／開主機中心 → 設定擁有者密碼 → 開始控制與 Tailscale），含 Gatekeeper／SmartScreen 提示處理、`remotedesk` 指令、Windows 原生 App 操作與 `%LOCALAPPDATA%\RemoteDesk` 路徑。
 - **安全機制**：沒有免密碼通道、密碼只存在被控端、訪客配對碼、防暴力嘗試、連線加密、密碼與 `device.json` 儲存位置說明。
 - **免費下載**：三個完整安裝檔（不是壓縮檔），附檔名、大小與 SHA-256。
-  - `downloads/RemoteDesk-0.7.3-macOS-arm64.pkg`（Apple 晶片，41,008,617 bytes）
-  - `downloads/RemoteDesk-0.7.3-macOS-x64.pkg`（Intel Mac，42,447,883 bytes）
+  - `downloads/RemoteDesk-0.7.3-macOS-arm64.pkg`（Apple 晶片，41,044,845 bytes）
+  - `downloads/RemoteDesk-0.7.3-macOS-x64.pkg`（Intel Mac，42,487,741 bytes）
   - `downloads/RemoteDesk-Setup-0.7.3.exe`（Windows x64，36,022,331 bytes，含原生主機中心 App）
 - **專用卸載程式（`#uninstall`）**：macOS 與 Windows 各一個雙擊即可完整移除的卸載檔，含刪除範圍、`device.json`／擁有者密碼會一併刪除的警告、Tailscale Serve `/rd` 不會被更動的說明，以及檔名、大小與 SHA-256。
-  - `downloads/RemoteDesk-Uninstaller-0.7.3.pkg`（macOS，scripts-only、無 payload，5,516 bytes）
+  - `downloads/RemoteDesk-Uninstaller-0.7.3.pkg`（macOS，scripts-only、無 payload，5,511 bytes）
   - `downloads/RemoteDesk-Uninstaller-0.7.3.exe`（Windows，獨立 NSIS 圖形卸載程式，433,821 bytes）
   - `downloads/SHA256SUMS.txt`（五個檔案的 `shasum -a 256 -c` 校驗檔）
-- **常見問題**：12 題 FAQ（含主機中心／主機狀態面板、Windows 原生 App、安裝檔系統警告、更新、專用卸載程式與 Tailscale Serve）。
+- **常見問題**：13 題 FAQ（含主機中心／主機狀態面板、Windows 原生 App、關閉螢幕／闔蓋的安全待命模式、安裝檔系統警告、更新、專用卸載程式與 Tailscale Serve）。
 
 ## 檔案結構
 
